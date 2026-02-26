@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        
+        body{
+            width: 100%;
+        }
+        section { 
+            padding: 80px ; 
+        }
+        .home1 img{
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;   
+            object-fit: cover;   
+            border: 3px solid #555252;
+        }
+
+        .home1 {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 210px ;
+            
+        }
+        #about{
+            background-color: #e9ecef;
+        }
+
+        #about p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: black;
+        }
+       
+        #skills{
+            background-color: #f8f9fa;
+            padding: 80px;
+        }
+        
+        .skill-box{
+            background: #f1f3f5;
+            padding: 25px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover{
+            transform: translateY(-6px);
+        }
+        
+        #contact p{
+            background-color: #f8f9fa;
+            min-height: 100vh;     
+            display: flex;
+            align-items: center;   
+            justify-content: center;
+            padding: 40px 0;       
+        }
+        
+        .project-card:hover { 
+            transform: translateY(-8px);
+        }
+        .pro{
+            background-color:#e9ecef;
+            padding: 260px;
+        }
+        .project-card{
+            padding: 10px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">KOWSIK M</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="home1"> 
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center">
+                    <h1 class="display-4 fw-bold">
+                        Hello, I'm <span>Kowsik M</span>
+                    </h1>
+                    <p class="lead">B.TECH Information Technology student</p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img style="width: 250px; height: 250px;" src="profile.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="text-center mb-5">About Me</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-10 text-center">
+                <p >
+                    Hello! I'm Kowsik, a dedicated and creative Front-End Developer who enjoys building modern, responsive, and user-friendly websites. I love transforming ideas into clean, interactive digital experiences that make an impact.
+                </p>
+
+                <p>
+                    I work confidently with HTML, CSS, JavaScript, and Bootstrap to design visually appealing interfaces with smooth performance. My focus is always on writing simple, maintainable code while creating layouts that look professional and feel intuitive for users.
+                </p>
+
+                <p>
+                    Beyond design, I continuously explore new technologies and best practices to improve my development skills. I believe learning never stops, and I’m always excited to take on new challenges that help me grow as a developer.
+                </p>
+
+                <p>
+                    My goal is to craft websites that are fast, accessible, and meaningful — delivering the best possible experience for every user.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+    <div class="container">
+        <h2 class="text-center mb-5">My Skills</h2>
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="skill-box shadow-sm">
+                    <h4 class="mb-3">Frontend</h4>
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Bootstrap</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-box shadow-sm">
+                    <h4 class="mb-3">Backend</h4>
+                    <p>C</p>
+                    <p>Python</p>
+                    <p>Java</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="skill-box shadow-sm">
+                    <h4 class="mb-3">Tools</h4>
+                    <p>GitHub</p>
+                    <p>Visual Studio Code</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    
+    <section id="projects" class="pro">
+    <div class="container">
+        <h2 class="text-center mb-5">My Projects</h2>
+        <div class="row g-6 justify-content-center">
+            <div class="col-md-5">
+                <div class="card project-card shadow-sm h-100">
+                    <img src="img1.png">
+                        <div class="card-body text-center">
+                        <h5 class="card-title">Restaurant Website</h5>
+                        <p class="card-text">A Restaurant website built with HTML & CSS.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card project-card shadow-sm h-100">
+                    <img src="img2.png">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Tourism Management</h5>
+                        <p class="card-text">A Tourism Management website built with Web Technology.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Me</h2>
+             <div class="row justify-content-center">
+                <div class="col-md-6">
+
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark w-100">Send Message</button>
+                    </form>
+                    <div class="text-center mt-4">
+                        <a href="https://github.com/Kowsik012" target="_blank" class="btn btn-outline-dark m-2">
+                            GitHub
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/kowsik-m-086106292/" target="_blank" class="btn btn-outline-dark m-2">
+                            LinkedIn
+                        </a>
+                        <a class="btn btn-outline-dark ">
+                            MailId: kowsik12m@gmail.com
+                        </a>
+                        <a class="btn btn-outline-dark m-2">
+                            Contact: 7603844649 
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0" style="color: white;">© KOWSIK M</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
